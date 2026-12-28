@@ -1,1 +1,1 @@
-{"icons": [{"name": "广发银行美国运通Lucky借记卡", "url": "https://cdn.jsdelivr.net/gh/MakerDap/card-face-source@61ddf2b704cce21085e0fa02fa48e1222e07ff52/cards/cgb-amex-lucky-debit.png"}], "name": "银行卡卡面"}
+{"name": "银行卡卡面", "icons": [{"name": "广发银行美国运通Lucky借记卡", "url": "https://cdn.jsdelivr.net/gh/MakerDap/card-face-source@f8f30da343f96c32976375ecd7b8ed3a7664f357/cards/cgb-amex-lucky-debit.png"}, {"name": "工商银行灵通卡默认卡面", "url": "https://cdn.jsdelivr.net/gh/MakerDap/card-face-source@f8f30da343f96c32976375ecd7b8ed3a7664f357/cards/icbc-lingtong-default.png"}]}
